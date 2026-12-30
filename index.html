@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<title>أسئلة مهمة — Information Systems</title>
+<style>
+:root{
+  --ink:#251f21; --ink2:#585254; --ink3:#8b8486; --hair:#eae9ea;
+  --sand:#f4efec; --teal:#73a89a; --teal-ink:#4a7f72;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:#fff;color:var(--ink);
+  font-family:system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Sans Arabic","Noto Naskh Arabic",sans-serif;
+  font-size:16px;line-height:1.75;
+}
+.wrap{max-width:760px;margin:0 auto;padding:26px 18px 64px}
+
+.hdr{padding-bottom:16px;border-bottom:2px solid var(--ink)}
+.sub{margin:0 0 8px;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-ink);font-weight:600;text-align:right}
+h1{margin:0;font-size:1.9rem;line-height:1.15;letter-spacing:-.01em;font-weight:700}
+.meta{margin:10px 0 0;font-size:.85rem;color:var(--ink2)}
+
+h2{margin:40px 0 4px;font-size:1.22rem;line-height:1.3;font-weight:700;letter-spacing:-.01em}
+h2 .en{display:block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-ink);font-weight:600;margin-bottom:6px;text-align:right}
+
+.qs{list-style:none;margin:6px 0 0;padding:0}
+.q{display:grid;grid-template-columns:1.6rem 1fr;gap:12px;padding:18px 0;border-top:1px solid var(--hair)}
+.q:first-child{border-top:0}
+.q-n{font-size:.78rem;font-weight:700;color:var(--teal-ink);padding-top:.4rem;text-align:center;font-variant-numeric:tabular-nums}
+.q-q{margin:0 0 .3rem;font-size:.95rem;line-height:1.5;font-weight:600;text-align:left}
+.q-a{margin:0 0 .55rem;font-size:1.02rem;line-height:1.55;text-align:left}
+.q-a:last-child{margin-bottom:0}
+.q-a b,.q-ar b{font-weight:700}
+bdi{white-space:nowrap}
+.q-ar{margin:0;font-size:1.02rem;line-height:1.95;color:#332b2d}
+
+.chip{display:inline-block;font-size:.66rem;font-weight:700;letter-spacing:.06em;color:var(--teal-ink);border:1px solid rgba(115,168,154,.55);border-radius:4px;padding:0 .32rem;margin-inline-start:.4rem;vertical-align:.1em}
+
+.tip{margin:.5rem 0 .7rem;background:var(--sand);border-radius:10px;padding:.55rem .7rem;font-size:.9rem;line-height:1.8;color:var(--ink2)}
+.tip-l{display:inline-block;font-size:.7rem;font-weight:700;color:var(--teal-ink);background:rgba(115,168,154,.18);border-radius:999px;padding:.05rem .5rem;margin-inline-end:.45rem}
+
+.ph{margin:16px 0 0}
+.ph a{display:block;border:1px solid var(--hair);border-radius:12px;overflow:hidden;background:var(--sand);line-height:0}
+.ph img{display:block;width:100%;height:auto}
+.ph figcaption{margin:.45rem 0 0;font-size:.78rem;color:var(--ink3);text-align:center}
+
+.cats{list-style:none;margin:16px 0 0;padding:0;border-top:1px solid var(--hair)}
+.cat{padding:14px 0;border-bottom:1px solid var(--hair)}
+.cat-h{margin:0 0 .3rem;font-size:1rem;font-weight:700;display:flex;align-items:baseline;gap:.5rem;flex-wrap:wrap}
+.cat-h .en{direction:ltr}
+.cat-ar{font-size:.78rem;font-weight:600;color:var(--teal-ink);background:rgba(115,168,154,.14);border-radius:999px;padding:.05rem .5rem}
+.cat-d{margin:0;font-size:.95rem;line-height:1.6;text-align:left;color:var(--ink)}
+.subs{margin:.45rem 0 0;display:flex;gap:.35rem;flex-wrap:wrap}
+.subs span{font-size:.8rem;color:var(--ink2);border:1px solid var(--hair);border-radius:999px;padding:.05rem .55rem}
+
+.bytes{list-style:none;margin:16px 0 0;padding:0}
+.bytes li{padding:11px 0;border-bottom:1px solid var(--hair);font-size:.98rem;text-align:left;line-height:1.5}
+
+.keys{list-style:none;margin:16px 0 0;padding:0}
+.keys li{display:flex;flex-wrap:wrap;align-items:baseline;gap:.15rem .6rem;padding:11px 0;border-bottom:1px solid var(--hair)}
+.keys .en{direction:ltr;font-weight:600;font-size:.98rem}
+.keys .gl{font-size:.88rem;color:var(--ink2)}
+
+.ft{margin-top:46px;padding-top:14px;border-top:1px solid var(--hair);font-size:.8rem;color:var(--ink3)}
+
+@media (min-width:768px){
+  .wrap{padding:44px 36px 80px}
+  h1{font-size:2.3rem}
+  .q{grid-template-columns:2rem 1fr;gap:16px;padding:22px 0}
+  .q-q{font-size:1.02rem}
+  .q-ar{font-size:1.08rem}
+  .cat-d{font-size:1rem}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="hdr">
+    <p class="sub">Information Systems</p>
+    <h1>أسئلة مهمة</h1>
+    <p class="meta">15 سؤال · امتحان 31 ديسمبر، 9 الصبح</p>
+  </header>
+
+  <ol class="qs">
+
+    <li class="q">
+      <div class="q-n">1</div>
+      <div class="q-b">
+        <p class="q-q" dir="ltr">Most common storage device?<span class="chip">MCQ</span></p>
+        <p class="q-a" dir="ltr">Internal <b>Hard disks</b></p>
+        <p class="q-ar">ممكن في الـ MCQ يسأل عن أكتر جهاز تخزين شائع، والإجابة: <bdi>Internal Hard disks</bdi>.</p>
+      </div>
+    </li>
+
+    <li class="q">
+      <div class="q-n">2</div>
+      <div class="q-b">
+        <p class="q-q" dir="ltr">Which component connects the various computer components together?</p>
+        <p class="q-a" dir="ltr">The <b>motherboard</b></p>
+        <p class="q-ar">القطعة اللي بتربط المكونات ببعضها هي <b>اللوحة الأم</b>.</p>
+        <p class="tip"><span class="tip-l">بصمجة</span> وعشان هي ام، فا هتقدر تربط باقي المكونات ببعض.</p>
+      </div>
+    </li>
+
+    <li class="q">
+      <div class="q-n">3</div>
+      <div class="q-b">
+        <p class="q-q" dir="ltr">Compared to some of the first computers which operated at below 30 MHz, the Pentium chips began at</p>
+        <p class="q-a" dir="ltr"><b>75 MHz</b></p>
+        <p class="q-ar">السرعة اللي بدأت بيها شرايح البانتيوم هي <bdi>75 MHz</bdi></p>
+        <p class="tip"><span class="tip-l">ملاحظة</span> نسبته قليلة إنه ييجي، بس خليه معانا برضو.</p>
+      </div>
+    </li>
+
+    <li class="q">
+      <div class="q-n">4</div>
+      <div class="q-b">
+        <p class="q-q" dir="ltr">The most important piece of hardware</p>
+        <p class="q-a" dir="ltr">The <b>processor</b></p>
+        <p class="q-ar">أهم قطعة هاردوير هي الـ<bdi>processor</bdi>، اللي هو <b>المعالج</b>.</p>
+      </div>
+    </li>
+
+    <li class="q">
+      <div class="q-n">5</div>
+      <div class="q-b">
+        <p class="q-q" dir="ltr">The processor has another name, which is CPU. It consists of two things.</p>
+        <p class="q-a" dir="ltr"><b>ALU</b> (Arithmetic/Logic Unit) and <b>CU</b> (Control Unit)</p>
+        <p class="q-ar">البروسيسور ليه مسمى تاني وهو الـ<bdi>CPU</bdi>، وبيتكون من حاجتين: <bdi>ALU</bdi> و <bdi>CU</bdi>.</p>
+      </div>
+    </li>
+
+    <li class="q">
+      <div class="q-n">6</div>
+      <div class="q-b">
+        <p class="q-q" dir="ltr">RAM is short for Random Access Memory, and it has two types.</p>
+        <p class="q-a" dir="ltr"><b>SRAM</b> and <b>DRAM</b></p>
+        <p class="q-ar">الـ<bdi>RAM</bdi> اختصار لـ<bdi>Random Access Memory</bdi>، وليها نوعين: <bdi>SRAM</bdi> و <bdi>DRAM</bdi>.</p>
+      </div>
+    </li>
+
+    <li class="q">
+      <div class="q-n">7</div>
+      <div class="q-b">
+        <p class="q-q" dir="ltr">There is a hard disk, which is what we store on. Information on hard disks can be</p>
+        <p class="q-a" dir="ltr"><b>Stored and deleted</b></p>
+        <p class="q-ar">عندنا حاجة اسمها هارد ديسك، ودي اللي بنخزن عليها. والمعلومات اللي على الهارد ديسك نقدر نعمل فيها إيه؟ الإجابة: <b>تخزينها وحذفها</b>.</p>
+      </div>
+    </li>
+
+    <li class="q">
+      <div class="q-n">8</div>
+      <div class="q-b">
+        <p class="q-q" dir="ltr">What is the first operation performed in a computer?</p>
+        <p class="q-a" dir="ltr"><b>Input</b></p>
+        <p class="q-ar">أول عملية بتتم في الكمبيوتر هي <b>الإدخال</b>، لأن ده الطبيعي: انت بتشغل الكمبيوتر وبتدخل عليه أوامر، سواء بالماوس أو بالكيبورد.</p>
+      </div>
+    </li>
+
+    <li class="q">
+      <div class="q-n">9</div>
+      <div class="q-b">
+        <p class="q-q" dir="ltr">The order of operations in a computer</p>
+        <p class="q-a" dir="ltr"><b>Input</b>, then <b>processing</b>, then <b>output</b></p>
+        <p class="q-ar">بنحفظ العمليات بالترتيب: إدخال، وبعدين معالجة، وبعدين نتايج.</p>
+      </div>
+    </li>
+
+    <li class="q">
+      <div class="q-n">10</div>
+      <div class="q-b">
+        <p class="q-q" dir="ltr">Two types of output</p>
+        <p class="q-a" dir="ltr"><b>Hard copy</b>: a result you can touch with your hands, printed on paper.</p>
+        <p class="tip"><span class="tip-l">بصمجة</span> الورق بتاع الطباعة ناشف، يعني Hard.</p>
+        <p class="q-a" dir="ltr"><b>Soft copy</b>: a result shown on the computer screen.</p>
+        <p class="tip"><span class="tip-l">بصمجة</span> Soft يعني ناعم، وعشان النتيجة ناعمة مش بنقدر نمسكها بأيدينا فا بنكتفي إننا نشوفها على الشاشة.</p>
+        <p class="q-ar">في نوعين من الـ<bdi>output</bdi>، اللي هي النتايج: <bdi>Hard copy</bdi> و <bdi>Soft copy</bdi>.</p>
+      </div>
+    </li>
+
+    <li class="q">
+      <div class="q-n">11</div>
+      <div class="q-b">
+        <p class="q-q" dir="ltr">A trackball is a ........ device.</p>
+        <p class="q-a" dir="ltr"><b>Pointing</b> (تأشير)</p>
+        <p class="q-ar">كرة التتبع هي جهاز <b>تأشير</b>.</p>
+      </div>
+    </li>
+
+    <li class="q">
+      <div class="q-n">12</div>
+      <div class="q-b">
+        <p class="q-q" dir="ltr">A trackball consists of a ball held by a socket containing</p>
+        <p class="q-a" dir="ltr"><b>Sensors</b></p>
+        <p class="q-ar">كرة التتبع بتتكون من كورة متثبتة في قاعدة تحتوي على <b>مستشعرات</b>.</p>
+      </div>
+    </li>
+
+    <li class="q">
+      <div class="q-n">13</div>
+      <div class="q-b">
+        <p class="q-q" dir="ltr">The sensors detect a rotation of the ball about</p>
+        <p class="q-a" dir="ltr"><b>Two axes</b></p>
+        <p class="q-ar">المستشعرات اللي في كرة التتبع بتكتشف دوران الكورة حوالين <b>محورين</b> بس.</p>
+      </div>
+    </li>
+
+    <li class="q">
+      <div class="q-n">14</div>
+      <div class="q-b">
+        <p class="q-q" dir="ltr">The ball is moved by</p>
+        <p class="q-a" dir="ltr"><b>Palm, fingers or thumb</b></p>
+        <p class="q-ar">الكورة بتتحرك عن طريق إيد الإنسان: <b>راحة الإيد أو الصوابع أو الإبهام</b>.</p>
+      </div>
+    </li>
+
+    <li class="q">
+      <div class="q-n">15</div>
+      <div class="q-b">
+        <p class="q-q" dir="ltr">Trackballs are seen on computerized special purpose equipment such as</p>
+        <p class="q-a" dir="ltr"><b>Ultrasound equipment</b></p>
+        <p class="q-ar">الكورة بتبقى موجودة في أجهزة الموجات فوق الصوتية، اللي هي <b><bdi>Ultrasound equipment</bdi></b></p>
+      </div>
+    </li>
+
+  </ol>
+
+  <h2><span class="en">Categories of Output</span>الـ 3 أقسام</h2>
+  <figure class="ph">
+    <a href="categories.jpg"><img src="categories.jpg" alt="صفحة الكتاب Categories of Output وعليها تعليقات أحمد بالقلم الأخضر" width="2293" height="1290" decoding="async"></a>
+    <figcaption>الصورة زي ما هي · اضغط عليها تتكبر</figcaption>
+  </figure>
+  <ul class="cats">
+    <li class="cat">
+      <p class="cat-h"><span class="en" dir="ltr">Text</span><span class="cat-ar">نص</span></p>
+      <p class="cat-d" dir="ltr">documents including reports, letters, pictures</p>
+      <p class="subs"><span>تقارير</span><span>جوابات</span><span>صور</span></p>
+    </li>
+    <li class="cat">
+      <p class="cat-h"><span class="en" dir="ltr">Graphics</span><span class="cat-ar">جرافيك</span></p>
+      <p class="cat-d" dir="ltr">charts, graphs</p>
+    </li>
+    <li class="cat">
+      <p class="cat-h"><span class="en" dir="ltr">Multimedia</span><span class="cat-ar">مالتي ميديا</span></p>
+      <p class="cat-d" dir="ltr">combination of text, graphics, video, audio</p>
+      <p class="subs"><span>صوت</span></p>
+    </li>
+  </ul>
+
+  <h2><span class="en">Byte sizes</span>أحجام البايت</h2>
+  <figure class="ph">
+    <a href="bytes.jpg"><img src="bytes.jpg" alt="صفحة الكتاب: About a thousand bytes is a kilobyte، وميجا وجيجا وتيرا" width="3162" height="1194" decoding="async"></a>
+    <figcaption>اضغط على الصورة تتكبر</figcaption>
+  </figure>
+  <ul class="bytes">
+    <li dir="ltr">About a thousand bytes is a <b>kilobyte (Kb)</b>.</li>
+    <li dir="ltr">About a million bytes is a <b>megabyte (Mb)</b>.</li>
+    <li dir="ltr">About a billion bytes is a <b>gigabyte (Gb)</b>.</li>
+    <li dir="ltr">About a trillion bytes is a <b>terabyte (Tb)</b>.</li>
+  </ul>
+
+  <h2><span class="en">Standard desktop keyboard layout</span>أقسام الكيبورد</h2>
+  <figure class="ph">
+    <a href="keyboard.jpg"><img src="keyboard.jpg" alt="رسم تخطيطي لكيبورد كمبيوتر مكتبي وأقسامه: Function Keys و Alphanumeric Keys و Control Keys و Arrow Keys و Keypad و Wrist Pad" width="1041" height="596" decoding="async"></a>
+    <figcaption>اضغط على الصورة تتكبر</figcaption>
+  </figure>
+  <ul class="keys">
+    <li><span class="en">Function Keys</span><span class="gl">مفاتيح الوظائف</span></li>
+    <li><span class="en">Alphanumeric Keys</span><span class="gl">مفاتيح الحروف والأرقام</span></li>
+    <li><span class="en">Control Keys</span><span class="gl">مفاتيح التحكم</span></li>
+    <li><span class="en">Arrow Keys</span><span class="gl">مفاتيح الأسهم</span></li>
+    <li><span class="en">Keypad</span><span class="gl">لوحة الأرقام</span></li>
+    <li><span class="en">Wrist Pad</span><span class="gl">مسند اليد</span></li>
+  </ul>
+
+  <footer class="ft">الأسئلة والإجابات من كلامك، والصفحات من صورك · <bdi>30 ديسمبر 2026</bdi></footer>
+
+</main>
+</body>
+</html>
